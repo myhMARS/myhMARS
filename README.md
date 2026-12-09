@@ -21,29 +21,29 @@ Based at `0xFFFF0` — where every program begins.
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2653%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2653%20hrs%2058%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-138.07%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-144.20%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                48282 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
-🌆 Daytime                151442 commits      ███████████████░░░░░░░░░░   60.19 % 
-🌃 Evening                50408 commits       █████░░░░░░░░░░░░░░░░░░░░   20.04 % 
-🌙 Night                  1461 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+🌞 Morning                50128 commits       █████░░░░░░░░░░░░░░░░░░░░   19.19 % 
+🌆 Daytime                157363 commits      ███████████████░░░░░░░░░░   60.23 % 
+🌃 Evening                52299 commits       █████░░░░░░░░░░░░░░░░░░░░   20.02 % 
+🌙 Night                  1488 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   43825 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.42 % 
-Tuesday                  45543 commits       █████░░░░░░░░░░░░░░░░░░░░   18.10 % 
-Wednesday                48075 commits       █████░░░░░░░░░░░░░░░░░░░░   19.11 % 
-Thursday                 51801 commits       █████░░░░░░░░░░░░░░░░░░░░   20.59 % 
-Friday                   55508 commits       ██████░░░░░░░░░░░░░░░░░░░   22.06 % 
-Saturday                 6745 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.68 % 
+Monday                   45319 commits       ████░░░░░░░░░░░░░░░░░░░░░   17.35 % 
+Tuesday                  47450 commits       █████░░░░░░░░░░░░░░░░░░░░   18.16 % 
+Wednesday                49978 commits       █████░░░░░░░░░░░░░░░░░░░░   19.13 % 
+Thursday                 53975 commits       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
+Friday                   57535 commits       ██████░░░░░░░░░░░░░░░░░░░   22.02 % 
+Saturday                 6925 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 Sunday                   96 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
 
@@ -54,15 +54,15 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   7 hrs 36 mins       █████████████████░░░░░░░░   69.09 % 
-TOML                     1 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-Markdown                 0 hrs 40 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
-Rust                     0 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-YAML                     0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.14 % 
+Python                   6 hrs 51 mins       █████████████████░░░░░░░░   66.28 % 
+TOML                     1 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Markdown                 0 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
+Rust                     0 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.88 % 
+YAML                     0 hrs 18 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
 
 🔥 Editors: 
-Pycharm                  8 hrs 53 mins       ████████████████████░░░░░   80.66 % 
-Rustrover                2 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
+Pycharm                  8 hrs 12 mins       ████████████████████░░░░░   79.44 % 
+Rustrover                2 hrs 2 mins        █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
 Datagrip                 0 hrs 6 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
 ```
 
@@ -79,7 +79,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:45:24 UTC
+ Last Updated on 09/12/2026 04:26:51 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
