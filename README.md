@@ -21,7 +21,7 @@ Based at `0xFFFF0` — where every program begins.
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2658%20hrs%2058%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2658%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -54,14 +54,14 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   5 hrs 44 mins       ██████████████████░░░░░░░   70.23 % 
-Markdown                 0 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.74 % 
-TOML                     0 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.34 % 
-Json                     0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
-Docker                   0 hrs 8 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.71 % 
+Python                   5 hrs 44 mins       ██████████████████░░░░░░░   70.55 % 
+Markdown                 0 hrs 55 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
+TOML                     0 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+Json                     0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+Docker                   0 hrs 8 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.72 % 
 
 🔥 Editors: 
-Pycharm                  8 hrs 10 mins       █████████████████████████   100.00 % 
+Pycharm                  8 hrs 8 mins        █████████████████████████   100.00 % 
 Vscode                   0 hrs 0 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 ```
 
@@ -78,7 +78,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 10:05:07 UTC
+ Last Updated on 13/12/2026 07:56:27 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
