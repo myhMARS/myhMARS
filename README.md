@@ -21,30 +21,30 @@ Based at `0xFFFF0` — where every program begins.
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2665%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2669%20hrs%2027%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-98.08%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-103.88%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                33183 commits       █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
-🌆 Daytime                100988 commits      ███████████████░░░░░░░░░░   59.93 % 
-🌃 Evening                33337 commits       █████░░░░░░░░░░░░░░░░░░░░   19.78 % 
-🌙 Night                  993 commits         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+🌞 Morning                35032 commits       █████░░░░░░░░░░░░░░░░░░░░   19.77 % 
+🌆 Daytime                106147 commits      ███████████████░░░░░░░░░░   59.91 % 
+🌃 Evening                34992 commits       █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+🌙 Night                  1014 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   27335 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.22 % 
-Tuesday                  31655 commits       █████░░░░░░░░░░░░░░░░░░░░   18.79 % 
-Wednesday                32686 commits       █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-Thursday                 36524 commits       █████░░░░░░░░░░░░░░░░░░░░   21.68 % 
-Friday                   36225 commits       █████░░░░░░░░░░░░░░░░░░░░   21.50 % 
-Saturday                 3980 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
-Sunday                   96 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+Monday                   28624 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
+Tuesday                  33310 commits       █████░░░░░░░░░░░░░░░░░░░░   18.80 % 
+Wednesday                34361 commits       █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
+Thursday                 38563 commits       █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
+Friday                   38111 commits       █████░░░░░░░░░░░░░░░░░░░░   21.51 % 
+Saturday                 4120 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Sunday                   96 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
 
@@ -54,15 +54,15 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   4 hrs 28 mins       ████████████████████░░░░░   78.95 % 
-TOML                     0 hrs 28 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 % 
-Typescript               0 hrs 16 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
-Docker                   0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-Json                     0 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+Python                   6 hrs 40 mins       ████████████████████░░░░░   78.66 % 
+Jinja2                   0 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+TOML                     0 hrs 26 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+Markdown                 0 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
+Typescript               0 hrs 12 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
 
 🔥 Editors: 
-Pycharm                  5 hrs 32 mins       ████████████████████████░   97.77 % 
-Vscode                   0 hrs 8 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
+Pycharm                  8 hrs 21 mins       █████████████████████████   98.52 % 
+Vscode                   0 hrs 8 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
 ```
 
 **I Mostly Code in Python** 
@@ -78,7 +78,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 24/12/2026 23:30:08 UTC
+ Last Updated on 25/12/2026 23:27:21 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
