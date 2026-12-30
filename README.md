@@ -21,29 +21,29 @@ Based at `0xFFFF0` — where every program begins.
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2673%20hrs%201%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2675%20hrs%2035%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-109.79%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-122.66%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                36975 commits       █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
-🌆 Daytime                111543 commits      ███████████████░░░░░░░░░░   59.88 % 
-🌃 Evening                36711 commits       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
-🌙 Night                  1035 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
+🌞 Morning                41103 commits       █████░░░░░░░░░░░░░░░░░░░░   19.94 % 
+🌆 Daytime                123420 commits      ███████████████░░░░░░░░░░   59.88 % 
+🌃 Evening                40521 commits       █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
+🌙 Night                  1083 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   30107 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
-Tuesday                  35033 commits       █████░░░░░░░░░░░░░░░░░░░░   18.81 % 
-Wednesday                36096 commits       █████░░░░░░░░░░░░░░░░░░░░   19.38 % 
-Thursday                 40650 commits       █████░░░░░░░░░░░░░░░░░░░░   21.82 % 
-Friday                   40022 commits       █████░░░░░░░░░░░░░░░░░░░░   21.49 % 
-Saturday                 4260 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
+Monday                   33203 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
+Tuesday                  38860 commits       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+Wednesday                39886 commits       █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
+Thursday                 45265 commits       █████░░░░░░░░░░░░░░░░░░░░   21.96 % 
+Friday                   44237 commits       █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
+Saturday                 4580 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
 Sunday                   96 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
@@ -54,15 +54,15 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   6 hrs 40 mins       ████████████████████░░░░░   78.89 % 
-Jinja2                   0 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
-TOML                     0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
-Docker                   0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.21 % 
-SQL                      0 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+Python                   7 hrs 53 mins       ███████████████████░░░░░░   76.08 % 
+Json                     0 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+Jinja2                   0 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
+Markdown                 0 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+Docker                   0 hrs 11 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 
 🔥 Editors: 
-Pycharm                  8 hrs 13 mins       ████████████████████████░   97.28 % 
-Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Pycharm                  10 hrs 7 mins       ████████████████████████░   97.67 % 
+Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
 ```
 
 **I Mostly Code in Python** 
@@ -78,7 +78,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 02:30:16 UTC
+ Last Updated on 30/12/2026 00:20:18 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
