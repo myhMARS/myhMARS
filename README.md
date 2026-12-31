@@ -21,29 +21,29 @@ Based at `0xFFFF0` — where every program begins.
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2675%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2676%20hrs%2031%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-122.66%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-107.68%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                41103 commits       █████░░░░░░░░░░░░░░░░░░░░   19.94 % 
-🌆 Daytime                123420 commits      ███████████████░░░░░░░░░░   59.88 % 
-🌃 Evening                40521 commits       █████░░░░░░░░░░░░░░░░░░░░   19.66 % 
-🌙 Night                  1083 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 % 
+🌞 Morning                36379 commits       █████░░░░░░░░░░░░░░░░░░░░   19.88 % 
+🌆 Daytime                109506 commits      ███████████████░░░░░░░░░░   59.85 % 
+🌃 Evening                36056 commits       █████░░░░░░░░░░░░░░░░░░░░   19.71 % 
+🌙 Night                  1023 commits        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   33203 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
-Tuesday                  38860 commits       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
-Wednesday                39886 commits       █████░░░░░░░░░░░░░░░░░░░░   19.35 % 
-Thursday                 45265 commits       █████░░░░░░░░░░░░░░░░░░░░   21.96 % 
-Friday                   44237 commits       █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
-Saturday                 4580 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Monday                   29829 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
+Tuesday                  34491 commits       █████░░░░░░░░░░░░░░░░░░░░   18.85 % 
+Wednesday                35415 commits       █████░░░░░░░░░░░░░░░░░░░░   19.36 % 
+Thursday                 39751 commits       █████░░░░░░░░░░░░░░░░░░░░   21.73 % 
+Friday                   39202 commits       █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+Saturday                 4180 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 Sunday                   96 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
@@ -54,15 +54,17 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   7 hrs 53 mins       ███████████████████░░░░░░   76.08 % 
-Json                     0 hrs 46 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
-Jinja2                   0 hrs 36 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.78 % 
-Markdown                 0 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
-Docker                   0 hrs 11 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+Python                   6 hrs 39 mins       ███████████████████░░░░░░   74.88 % 
+Json                     0 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
+Jinja2                   0 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
+Markdown                 0 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.60 % 
+SQL                      0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
 
 🔥 Editors: 
-Pycharm                  10 hrs 7 mins       ████████████████████████░   97.67 % 
-Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.33 % 
+Pycharm                  8 hrs 31 mins       ████████████████████████░   95.86 % 
+Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Androidstudio            0 hrs 5 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Vscode                   0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 ```
 
 **I Mostly Code in Python** 
@@ -78,7 +80,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 00:20:18 UTC
+ Last Updated on 31/12/2026 00:19:01 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
