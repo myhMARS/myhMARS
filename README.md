@@ -54,17 +54,17 @@ Sunday                   96 commits          ░░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   6 hrs 37 mins       ██████████████████░░░░░░░   72.39 % 
-Json                     0 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.44 % 
-Jinja2                   0 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-Kotlin                   0 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-Markdown                 0 hrs 19 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+Python                   4 hrs 1 mins        █████████████████░░░░░░░░   69.89 % 
+Json                     0 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+Kotlin                   0 hrs 21 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
+Markdown                 0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
+SQL                      0 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
 
 🔥 Editors: 
-Pycharm                  8 hrs 28 mins       ███████████████████████░░   92.61 % 
-Androidstudio            0 hrs 23 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
-Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.64 % 
-Vscode                   0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+Pycharm                  5 hrs 5 mins        ██████████████████████░░░   88.26 % 
+Androidstudio            0 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
+Datagrip                 0 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
+Vscode                   0 hrs 3 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
 ```
 
 **I Mostly Code in Python** 
@@ -80,7 +80,7 @@ Kotlin                   1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 01/01/2027 00:15:17 UTC
+ Last Updated on 02/01/2027 00:24:05 UTC
 <!--END_SECTION:waka-->
 
 ## 🚀 Featured Projects
